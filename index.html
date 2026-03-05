@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Rudra Makodiya | Portfolio</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(135deg,#0f172a,#1e293b,#020617);
+color:white;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:rgba(0,0,0,0.4);
+backdrop-filter:blur(10px);
+position:sticky;
+top:0;
+}
+
+nav h2{
+color:#38bdf8;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-size:16px;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#38bdf8;
+}
+
+/* HERO */
+
+.hero{
+height:80vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h1{
+font-size:55px;
+margin-bottom:10px;
+}
+
+.hero span{
+color:#38bdf8;
+}
+
+.hero p{
+opacity:0.8;
+font-size:18px;
+margin-bottom:20px;
+}
+
+.hero button{
+padding:12px 25px;
+border:none;
+background:#38bdf8;
+color:black;
+font-weight:bold;
+border-radius:8px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.hero button:hover{
+transform:scale(1.1);
+}
+
+/* SECTION */
+
+section{
+padding:80px 10%;
+text-align:center;
+}
+
+section h2{
+font-size:35px;
+margin-bottom:30px;
+color:#38bdf8;
+}
+
+/* PORTFOLIO */
+
+iframe{
+width:90%;
+height:600px;
+border:none;
+border-radius:15px;
+box-shadow:0 20px 40px rgba(0,0,0,0.5);
+}
+
+/* FOOTER */
+
+footer{
+margin-top:60px;
+padding:20px;
+text-align:center;
+background:#020617;
+font-size:14px;
+opacity:0.7;
+}
+
+</style>
+</head>
+
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+<h2>Rudra</h2>
+
+<div>
+<a href="#">Home</a>
+<a href="#portfolio">Portfolio</a>
+</div>
+
+</nav>
+
+<!-- HERO -->
+
+<div class="hero">
+
+<h1>Hello, I'm <span>Rudra Makodiya</span></h1>
+
+<p>Welcome to my portfolio website</p>
+
+<a href="#portfolio">
+<button>View My Work</button>
+</a>
+
+</div>
+
+<!-- PORTFOLIO -->
+
+<section id="portfolio">
+
+<h2>My Portfolio</h2>
+
+<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vT-u8gWuQ_CqaAoX0uXM0-fu2rk9npdidcb-5_JC58d69MCnkQWIEICZuIYc8cEQ7ZD1pWspdez4m-U/embed?start=true&loop=true&delayms=60000"></iframe>
+
+</section>
+
+<footer>
+
+© 2026 Rudra Makodiya
+
+</footer>
+
+</body>
+</html>
